@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Récapitulatif — Clôture 2026</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,sans-serif;background:#F5F4EF;color:#1a1a18;min-height:100vh;padding:1.5rem}
+.wrap{max-width:800px;margin:0 auto}
+.header{background:white;border-radius:12px;border:1px solid #e5e3da;padding:1.25rem;margin-bottom:1.5rem}
+.logo{font-size:1.1rem;font-weight:600;letter-spacing:1px}.logo .gold{color:#B8982A}
+.subtitle{font-size:13px;color:#888780;margin-top:4px}
+.card{background:white;border-radius:12px;border:1px solid #e5e3da;padding:1.25rem;margin-bottom:1rem}
+.card-head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.card-title{font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px}
+.card-title i{color:#B8982A;font-size:18px}
+.badge{border-radius:20px;padding:4px 12px;font-size:11.5px;font-weight:500;white-space:nowrap}
+.badge-auto{background:#EAF3DE;color:#3B6D11}
+.badge-manuel{background:#FAEEDA;color:#633806}
+.badge-admin{background:#E8EEFB;color:#2C4A8C}
+.desc{font-size:13px;color:#5F5E5A;line-height:1.5;margin-bottom:10px}
+.links{display:flex;flex-direction:column;gap:6px}
+.link-row{display:flex;align-items:center;gap:8px;font-size:13px}
+.link-row i{color:#888780;font-size:14px;flex-shrink:0}
+.link-row a{color:#B8982A;text-decoration:none;word-break:break-all}
+.link-row a:hover{text-decoration:underline}
+.link-label{color:#888780;min-width:90px;flex-shrink:0}
+.todo{background:#FCEBEB;border-radius:8px;padding:10px 12px;font-size:12.5px;color:#A32D2D;margin-top:10px;display:flex;align-items:flex-start;gap:8px}
+.section-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;color:#888780;margin:1.5rem 0 0.75rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div class="logo"><span class="gold">EDGARD</span> OPTICIENS</div>
+    <div class="subtitle">Récapitulatif — Outils clôture annuelle 2026</div>
+  </div>
+
+  <div class="section-title">Guides magasins</div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title"><i class="ti ti-calendar-event"></i>Anticipation bilan (23/09)</div>
+      <div class="badge badge-manuel">Envoi manuel</div>
+    </div>
+    <div class="desc">5 étapes : stock, rétrocessions, BL, goodies, procédure. Le directeur valide chaque étape au fil de l'eau.</div>
+    <div class="links">
+      <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Guide magasin</span><a href="https://comptabilite-edgard.github.io/cloture/" target="_blank">comptabilite-edgard.github.io/cloture</a></div>
+    </div>
+    <div class="todo"><i class="ti ti-alert-triangle"></i>Aucun envoi automatique construit — le lien doit être envoyé manuellement aux magasins.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title"><i class="ti ti-calendar-event"></i>Clôture 30 septembre</div>
+      <div class="badge badge-manuel">Envoi manuel</div>
+    </div>
+    <div class="desc">4 étapes : BL fournisseurs, inventaire de caisse, chèques différés, inventaire du stock.</div>
+    <div class="links">
+      <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Guide magasin</span><a href="https://comptabilite-edgard.github.io/cloture-30sept/" target="_blank">comptabilite-edgard.github.io/cloture-30sept</a></div>
+    </div>
+    <div class="todo"><i class="ti ti-alert-triangle"></i>Aucun envoi automatique construit — le lien doit être envoyé manuellement aux magasins.<br>Reste à faire : captures d'écran de l'étape "Inventaire du stock".</div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title"><i class="ti ti-cash"></i>Tiers-Payant</div>
+      <div class="badge badge-auto">Envoi automatique — 01/10 à 8h</div>
+    </div>
+    <div class="desc">Procédure Optimum + dépôt du fichier détaillé. Lien réutilisable (plusieurs magasins par collaborateur).</div>
+    <div class="links">
+      <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Page magasin</span><a href="https://comptabilite-edgard.github.io/tiers-payant/" target="_blank">comptabilite-edgard.github.io/tiers-payant</a></div>
+    </div>
+  </div>
+
+  <div class="section-title">Flux pilotés depuis une page admin (toi)</div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title"><i class="ti ti-building-warehouse"></i>Immobilisations (Immos)</div>
+      <div class="badge badge-admin">Déclenché par toi</div>
+    </div>
+    <div class="desc">Tu sélectionnes le magasin et importes le document depuis la page admin ; le magasin reçoit ensuite le lien de pointage par mail.</div>
+    <div class="links">
+      <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Page admin</span><a href="https://comptabilite-edgard.github.io/immos/" target="_blank">comptabilite-edgard.github.io/immos</a></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title"><i class="ti ti-file-invoice"></i>Dossiers commandés non facturés</div>
+      <div class="badge badge-admin">Déclenché par toi</div>
+    </div>
+    <div class="desc">Tu sélectionnes le magasin et importes le fichier Excel brut Optimum ; le magasin reçoit le lien pour qualifier chaque dossier.</div>
+    <div class="links">
+      <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Page admin</span><a href="https://comptabilite-edgard.github.io/dossiers-atelier/" target="_blank">comptabilite-edgard.github.io/dossiers-atelier</a></div>
+    </div>
+    <div class="todo"><i class="ti ti-alert-triangle"></i>Page 2 (procédure Optimum + upload, lien différent) pas encore construite.</div>
+  </div>
+
+  <div class="section-title">Pilotage</div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title"><i class="ti ti-layout-dashboard"></i>Dashboard global</div>
+      <div class="badge badge-admin">Usage personnel uniquement</div>
+    </div>
+    <div class="desc">Vue consolidée par magasin sur les 5 flux ci-dessus. Accès protégé par jeton — ne pas partager ce lien.</div>
+    <div class="links">
+      <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Dashboard</span><a href="https://comptabilite-edgard.github.io/dashboard-cloture/" target="_blank">comptabilite-edgard.github.io/dashboard-cloture</a></div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
