@@ -28,6 +28,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F5F4EF;color:#1a
 .link-row a:hover{text-decoration:underline}
 .link-label{color:#888780;min-width:90px;flex-shrink:0}
 .todo{background:#FCEBEB;border-radius:8px;padding:10px 12px;font-size:12.5px;color:#A32D2D;margin-top:10px;display:flex;align-items:flex-start;gap:8px}
+.info{background:#E8EEFB;border-radius:8px;padding:10px 12px;font-size:12.5px;color:#2C4A8C;margin-top:10px;display:flex;align-items:flex-start;gap:8px}
 .section-title{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:0.5px;color:#888780;margin:1.5rem 0 0.75rem}
 </style>
 </head>
@@ -49,19 +50,18 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F5F4EF;color:#1a
     <div class="links">
       <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Guide magasin</span><a href="https://comptabilite-edgard.github.io/cloture/" target="_blank">comptabilite-edgard.github.io/cloture</a></div>
     </div>
-    <div class="todo"><i class="ti ti-alert-triangle"></i>Envoi général déclenché manuellement par Déborah, une fois la réunion avec les directeurs passée. Un test isolé vers m.gendre@groupe-edgard.com (objet "MANSO") est disponible dans n8n.</div>
   </div>
 
   <div class="card">
     <div class="card-head">
       <div class="card-title"><i class="ti ti-calendar-event"></i>Clôture 30 septembre</div>
-      <div class="badge badge-auto">Envoi automatique — 30/09 à 7h (provisoire)</div>
+      <div class="badge badge-auto">Envoi automatique — 30/09 à 9h</div>
     </div>
     <div class="desc">4 étapes : BL fournisseurs, inventaire de caisse, chèques différés, inventaire du stock.</div>
     <div class="links">
       <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Guide magasin</span><a href="https://comptabilite-edgard.github.io/cloture-30sept/" target="_blank">comptabilite-edgard.github.io/cloture-30sept</a></div>
     </div>
-    <div class="todo"><i class="ti ti-alert-triangle"></i>Date/heure à valider avec la direction.<br>Reste à faire : captures d'écran de l'étape "Inventaire du stock".</div>
+    <div class="info"><i class="ti ti-info-circle"></i>Reste à faire : captures d'écran de l'étape "Inventaire du stock".</div>
   </div>
 
   <div class="card">
@@ -80,7 +80,7 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F5F4EF;color:#1a
   <div class="card">
     <div class="card-head">
       <div class="card-title"><i class="ti ti-building-warehouse"></i>Immobilisations (Immos)</div>
-      <div class="badge badge-admin">Déclenché par toi</div>
+      <div class="badge badge-admin">Déclenché par toi — 11/09/2026</div>
     </div>
     <div class="desc">Tu sélectionnes le magasin et importes le document depuis la page admin ; le magasin reçoit ensuite le lien de pointage par mail.</div>
     <div class="links">
@@ -91,13 +91,23 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F5F4EF;color:#1a
   <div class="card">
     <div class="card-head">
       <div class="card-title"><i class="ti ti-file-invoice"></i>Dossiers commandés non facturés</div>
-      <div class="badge badge-admin">Déclenché par toi</div>
+      <div class="badge badge-admin">Déclenché par toi — 01/10/2026</div>
     </div>
     <div class="desc">Tu sélectionnes le magasin et importes le fichier Excel brut Optimum ; le magasin reçoit le lien pour qualifier chaque dossier.</div>
     <div class="links">
       <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Page admin</span><a href="https://comptabilite-edgard.github.io/dossiers-atelier/" target="_blank">comptabilite-edgard.github.io/dossiers-atelier</a></div>
     </div>
-    <div class="todo"><i class="ti ti-alert-triangle"></i>Page 2 (procédure Optimum + upload, lien différent) pas encore construite.</div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title"><i class="ti ti-currency-euro-off"></i>Dossiers à prix de vente 0€</div>
+      <div class="badge badge-admin">Déclenché par toi — 11/09/2026</div>
+    </div>
+    <div class="desc">Tu sélectionnes le magasin et importes le fichier Excel brut ; la page filtre automatiquement les dossiers à 0€ et génère un PDF envoyé au magasin. Aucun retour attendu — deadline magasin 18/09/2026.</div>
+    <div class="links">
+      <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Page admin</span><a href="https://comptabilite-edgard.github.io/dossiers-prix-zero/" target="_blank">comptabilite-edgard.github.io/dossiers-prix-zero</a></div>
+    </div>
   </div>
 
   <div class="section-title">Pilotage</div>
@@ -110,6 +120,17 @@ body{font-family:system-ui,-apple-system,sans-serif;background:#F5F4EF;color:#1a
     <div class="desc">Vue consolidée par magasin sur les 5 flux ci-dessus. Accès protégé par jeton — ne pas partager ce lien.</div>
     <div class="links">
       <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Dashboard</span><a href="https://comptabilite-edgard.github.io/dashboard-cloture/" target="_blank">comptabilite-edgard.github.io/dashboard-cloture</a></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <div class="card-title"><i class="ti ti-mail-cog"></i>Gestion des listes de diffusion</div>
+      <div class="badge badge-admin">Usage personnel uniquement</div>
+    </div>
+    <div class="desc">Visualiser et modifier (ajouter/retirer/associer un magasin) les adresses email des 3 campagnes de diffusion (Tiers-Payant, Anticipation bilan, Clôture 30/09), ainsi que la correspondance magasin ↔ email utilisée par Immos, Dossiers atelier et Dossiers prix zéro.</div>
+    <div class="links">
+      <div class="link-row"><i class="ti ti-link"></i><span class="link-label">Gestion emails</span><a href="https://comptabilite-edgard.github.io/diffusion-emails/" target="_blank">comptabilite-edgard.github.io/diffusion-emails</a></div>
     </div>
   </div>
 
